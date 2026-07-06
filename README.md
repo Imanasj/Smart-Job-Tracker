@@ -1,9 +1,4 @@
 # Smart Job Tracker — Deliverable II
-### 420-940-VA System Development | Iman Mohammad
-
----
-
-## What's New in Deliverable II
 
 | Feature | Details |
 |---|---|
